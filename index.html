@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Essential laws and cultural norms for the world's most visited countries." />
+  <meta name="theme-color" content="#071b2e" />
+  <title>TravelWise | Laws & Cultural Norms</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#countries">Skip to countries</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="TravelWise home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img">
+          <path d="M24 3.5a20.5 20.5 0 1 0 0 41 20.5 20.5 0 0 0 0-41Z" />
+          <path d="M10.5 24h27M24 4c5.4 5.7 8.1 12.4 8.1 20S29.4 38.3 24 44M24 4c-5.4 5.7-8.1 12.4-8.1 20S18.6 38.3 24 44" />
+        </svg>
+      </span>
+      <span>Travel<span>Wise</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#countries">Explore</a>
+      <a href="#guide">Travel guide</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a class="header-cta" href="#countries">Browse countries</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Travel informed</div>
+        <h1 id="hero-title">Know before<br />you <em>go.</em></h1>
+        <p>
+          A practical guide to important laws, customs, and everyday etiquette in the world's most visited countries.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#countries">
+            Explore destinations
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </a>
+          <a class="button button-ghost" href="#guide">How to use this guide</a>
+        </div>
+        <div class="trust-row" aria-label="Guide features">
+          <span><i>✓</i> Practical summaries</span>
+          <span><i>✓</i> Mobile friendly</span>
+          <span><i>✓</i> Source links</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Featured travel guidance">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="globe" aria-hidden="true">
+          <svg viewBox="0 0 440 440">
+            <circle cx="220" cy="220" r="196" />
+            <ellipse cx="220" cy="220" rx="86" ry="196" />
+            <ellipse cx="220" cy="220" rx="151" ry="196" />
+            <path d="M24 220h392M51 120h338M51 320h338" />
+          </svg>
+        </div>
+        <article class="floating-card floating-card-law">
+          <span class="mini-icon mini-icon-law">§</span>
+          <div><strong>Local laws</strong><small>Know the rules</small></div>
+        </article>
+        <article class="floating-card floating-card-culture">
+          <span class="mini-icon mini-icon-culture">◎</span>
+          <div><strong>Cultural norms</strong><small>Travel respectfully</small></div>
+        </article>
+        <article class="floating-card floating-card-count">
+          <strong>20</strong><span>top destinations</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Website statistics">
+      <div><strong>20</strong><span>Popular countries</span></div>
+      <div><strong>120+</strong><span>Essential tips</span></div>
+      <div><strong>5</strong><span>World regions</span></div>
+      <div><strong>1</strong><span>Smarter trip</span></div>
+    </section>
+
+    <section class="explorer" id="countries" aria-labelledby="countries-title">
+      <div class="section-heading">
+        <div>
+          <span class="kicker">Destination guide</span>
+          <h2 id="countries-title">Explore the top 20</h2>
+          <p>Search by country or filter by region. Open any card for the most important visitor guidance.</p>
+        </div>
+        <div class="ranking-note">
+          <span>2024</span>
+          <p>Broad international visitor ranking</p>
+        </div>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="search-box" for="country-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
+          <input id="country-search" type="search" placeholder="Search a country, law, or custom" autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+        <div class="filters" role="group" aria-label="Filter countries by region">
+          <button class="filter-button active" data-region="all" type="button">All</button>
+          <button class="filter-button" data-region="Europe" type="button">Europe</button>
+          <button class="filter-button" data-region="Asia" type="button">Asia</button>
+          <button class="filter-button" data-region="Americas" type="button">Americas</button>
+          <button class="filter-button" data-region="Middle East" type="button">Middle East</button>
+        </div>
+      </div>
+
+      <div class="results-bar" aria-live="polite">
+        <span id="results-count">Showing 20 countries</span>
+        <span class="legend"><i class="dot dot-law"></i> Laws <i class="dot dot-culture"></i> Cultural norms</span>
+      </div>
+
+      <div class="country-grid" id="country-grid"></div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <div>⌕</div>
+        <h3>No destinations found</h3>
+        <p>Try another country, region, law, or cultural custom.</p>
+        <button id="clear-search" class="button button-dark" type="button">Clear search</button>
+      </div>
+    </section>
+
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <div class="guide-copy">
+        <span class="kicker light">Use the guide wisely</span>
+        <h2 id="guide-title">Travel with awareness, not assumptions.</h2>
+        <p>
+          Laws can change, and local rules may differ by city or region. Use these summaries as a starting point, then verify the latest requirements before departure.
+        </p>
+        <a class="button button-light" href="#countries">Start exploring</a>
+      </div>
+      <div class="guide-steps">
+        <article><span>01</span><div><h3>Review the essentials</h3><p>Check identification, medication, alcohol, photography, and public-conduct rules.</p></div></article>
+        <article><span>02</span><div><h3>Respect local culture</h3><p>Learn greetings, dress expectations, dining etiquette, and religious customs.</p></div></article>
+        <article><span>03</span><div><h3>Verify before departure</h3><p>Confirm current guidance through official government and embassy sources.</p></div></article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <span class="kicker">A better way to prepare</span>
+        <h2>Confidence begins before takeoff.</h2>
+      </div>
+      <p>
+        TravelWise organizes essential visitor information into quick, readable country guides. It is designed for trip planning and general education, not as a substitute for legal advice.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand brand-footer" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 3.5a20.5 20.5 0 1 0 0 41 20.5 20.5 0 0 0 0-41Z" /><path d="M10.5 24h27M24 4c5.4 5.7 8.1 12.4 8.1 20S29.4 38.3 24 44M24 4c-5.4 5.7-8.1 12.4-8.1 20S18.6 38.3 24 44" /></svg>
+        </span>
+        <span>Travel<span>Wise</span></span>
+      </a>
+      <p>Understand the rules. Respect the culture. Enjoy the journey.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 TravelWise</span>
+      <span>Informational guidance only. Always verify current local requirements.</span>
+    </div>
+  </footer>
+
+  <dialog class="country-dialog" id="country-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close country guide">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
